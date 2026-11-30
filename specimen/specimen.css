@@ -239,7 +239,8 @@ h3 {
   gap: var(--space-xs);
   align-items: center;
   padding: var(--space-xs) var(--space-sm);
-  border: var(--border-width) solid;
+  border-width: var(--border-width);
+  border-style: solid;
   border-radius: var(--radius-pill);
   font-size: var(--text-compact);
   font-weight: var(--weight-strong);
@@ -300,7 +301,8 @@ h3 {
 .notice {
   margin: 0;
   padding: var(--space-sm) var(--space-md);
-  border: var(--border-width) solid;
+  border-width: var(--border-width);
+  border-style: solid;
   border-radius: var(--radius-medium);
   font-size: var(--text-small);
 }
