@@ -1,0 +1,117 @@
+<style>
+  .rf { font-family: system-ui, sans-serif; font-size: 12px; border-radius: 8px; overflow: hidden; display: flex; height: 250px; border: 1px solid var(--border); background: var(--canvas); color: var(--ink); }
+  .rf .nav { width: 108px; background: var(--nav); color: var(--nav-ink); padding: 10px 8px; display: flex; flex-direction: column; gap: 3px; }
+  .rf .brand { font-weight: 700; font-size: 13px; margin: 0 4px 8px; letter-spacing: .02em; }
+  .rf .brand i { font-style: normal; color: var(--nav-accent); }
+  .rf .ni { padding: 5px 6px; border-radius: 5px; color: var(--nav-muted); }
+  .rf .ni.on { background: var(--nav-selected); color: var(--nav-ink); font-weight: 600; }
+  .rf .main { flex: 1; padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .rf .top { display: flex; align-items: center; justify-content: space-between; }
+  .rf h4 { margin: 0; font-size: 14px; font-weight: 650; }
+  .rf .btn { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 6px; padding: 5px 10px; font-weight: 600; font-size: 11px; }
+  .rf .ghost { background: transparent; color: var(--accent-ink); border: 1px solid var(--border-strong); border-radius: 6px; padding: 4px 9px; font-size: 11px; font-weight: 600; }
+  .rf .card { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; }
+  .rf .row { display: flex; align-items: center; gap: 8px; padding: 6px 9px; border-top: 1px solid var(--border); }
+  .rf .row:first-child { border-top: 0; }
+  .rf .row.sel { background: var(--selected); box-shadow: inset 3px 0 0 var(--accent); }
+  .rf .t { flex: 1; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .rf .m { color: var(--ink-muted); font-size: 11px; }
+  .rf .b { font-size: 10px; font-weight: 600; padding: 1px 7px; border-radius: 99px; white-space: nowrap; }
+  .rf .ok { background: var(--ok-bg); color: var(--ok); }
+  .rf .run { background: var(--info-bg); color: var(--info); }
+  .rf .warn { background: var(--warn-bg); color: var(--warn); }
+  .rf .bad { background: var(--bad-bg); color: var(--bad); }
+  .rf .banner { background: var(--warn-bg); color: var(--warn); border-radius: 6px; padding: 5px 9px; font-size: 11px; }
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .pair .lbl { font-size: 11px; opacity: .6; margin: 0 0 4px; }
+
+  /* A — Tide: dark deep-sea navigation, teal accent, cool neutral canvas */
+  .tide-l { --canvas: oklch(97.5% 0.006 220); --surface: #fff; --ink: oklch(25% 0.03 230); --ink-muted: oklch(50% 0.025 230); --border: oklch(91% 0.01 220); --border-strong: oklch(78% 0.02 220);
+    --nav: oklch(26% 0.04 235); --nav-ink: oklch(96% 0.01 220); --nav-muted: oklch(78% 0.03 220); --nav-selected: oklch(34% 0.05 225); --nav-accent: oklch(78% 0.12 185);
+    --accent: oklch(52% 0.11 195); --accent-ink: oklch(45% 0.1 195); --on-accent: #fff; --selected: oklch(95% 0.025 195);
+    --ok: oklch(42% 0.1 155); --ok-bg: oklch(94% 0.04 155); --info: oklch(43% 0.12 245); --info-bg: oklch(94% 0.03 245); --warn: oklch(46% 0.1 70); --warn-bg: oklch(95% 0.05 85); --bad: oklch(48% 0.16 25); --bad-bg: oklch(94% 0.03 20); }
+  .tide-d { --canvas: oklch(19% 0.025 235); --surface: oklch(23% 0.03 235); --ink: oklch(94% 0.01 220); --ink-muted: oklch(74% 0.02 220); --border: oklch(31% 0.03 235); --border-strong: oklch(42% 0.03 230);
+    --nav: oklch(15% 0.025 235); --nav-ink: oklch(95% 0.01 220); --nav-muted: oklch(72% 0.03 220); --nav-selected: oklch(26% 0.04 225); --nav-accent: oklch(78% 0.12 185);
+    --accent: oklch(74% 0.11 190); --accent-ink: oklch(80% 0.1 190); --on-accent: oklch(20% 0.03 235); --selected: oklch(28% 0.04 200);
+    --ok: oklch(80% 0.12 155); --ok-bg: oklch(30% 0.05 155); --info: oklch(80% 0.09 245); --info-bg: oklch(30% 0.06 245); --warn: oklch(84% 0.11 80); --warn-bg: oklch(32% 0.05 75); --bad: oklch(78% 0.12 25); --bad-bg: oklch(31% 0.07 25); }
+
+  /* B — Lagoon: all-light and airy, sand canvas, aqua accent, coral highlight */
+  .lag-l { --canvas: oklch(97.5% 0.012 85); --surface: #fff; --ink: oklch(27% 0.03 200); --ink-muted: oklch(52% 0.03 200); --border: oklch(91% 0.015 85); --border-strong: oklch(80% 0.02 85);
+    --nav: oklch(95% 0.02 85); --nav-ink: oklch(27% 0.03 200); --nav-muted: oklch(50% 0.03 200); --nav-selected: oklch(90% 0.04 190); --nav-accent: oklch(64% 0.15 35);
+    --accent: oklch(55% 0.1 200); --accent-ink: oklch(47% 0.09 200); --on-accent: #fff; --selected: oklch(95% 0.03 190);
+    --ok: oklch(42% 0.1 160); --ok-bg: oklch(94% 0.04 160); --info: oklch(44% 0.1 230); --info-bg: oklch(94% 0.03 230); --warn: oklch(47% 0.1 65); --warn-bg: oklch(95% 0.05 80); --bad: oklch(50% 0.15 30); --bad-bg: oklch(94% 0.035 30); }
+  .lag-d { --canvas: oklch(21% 0.015 200); --surface: oklch(25% 0.018 200); --ink: oklch(94% 0.012 85); --ink-muted: oklch(75% 0.015 85); --border: oklch(33% 0.02 200); --border-strong: oklch(44% 0.02 200);
+    --nav: oklch(24% 0.018 200); --nav-ink: oklch(94% 0.012 85); --nav-muted: oklch(72% 0.02 85); --nav-selected: oklch(32% 0.04 195); --nav-accent: oklch(74% 0.13 35);
+    --accent: oklch(76% 0.1 195); --accent-ink: oklch(80% 0.09 195); --on-accent: oklch(21% 0.02 200); --selected: oklch(30% 0.035 195);
+    --ok: oklch(80% 0.11 160); --ok-bg: oklch(31% 0.05 160); --info: oklch(80% 0.08 230); --info-bg: oklch(31% 0.05 230); --warn: oklch(84% 0.1 80); --warn-bg: oklch(32% 0.05 75); --bad: oklch(79% 0.12 30); --bad-bg: oklch(32% 0.06 30); }
+
+  /* C — Abyss: dark-first ink-blue, bioluminescent cyan, crisp light counterpart */
+  .aby-l { --canvas: oklch(98% 0.004 260); --surface: #fff; --ink: oklch(22% 0.04 265); --ink-muted: oklch(50% 0.03 265); --border: oklch(91% 0.01 260); --border-strong: oklch(78% 0.02 260);
+    --nav: #fff; --nav-ink: oklch(22% 0.04 265); --nav-muted: oklch(50% 0.03 265); --nav-selected: oklch(94% 0.03 215); --nav-accent: oklch(58% 0.13 215);
+    --accent: oklch(50% 0.13 230); --accent-ink: oklch(45% 0.12 230); --on-accent: #fff; --selected: oklch(95% 0.03 215);
+    --ok: oklch(43% 0.11 150); --ok-bg: oklch(94% 0.04 150); --info: oklch(45% 0.14 280); --info-bg: oklch(94% 0.03 280); --warn: oklch(47% 0.1 70); --warn-bg: oklch(95% 0.05 85); --bad: oklch(49% 0.17 20); --bad-bg: oklch(94% 0.03 20); }
+  .aby-d { --canvas: oklch(15% 0.03 265); --surface: oklch(19% 0.035 265); --ink: oklch(93% 0.015 240); --ink-muted: oklch(70% 0.03 250); --border: oklch(27% 0.04 265); --border-strong: oklch(38% 0.05 260);
+    --nav: oklch(12% 0.03 265); --nav-ink: oklch(93% 0.015 240); --nav-muted: oklch(66% 0.04 250); --nav-selected: oklch(22% 0.05 240); --nav-accent: oklch(84% 0.14 200);
+    --accent: oklch(82% 0.13 205); --accent-ink: oklch(85% 0.12 205); --on-accent: oklch(15% 0.03 265); --selected: oklch(23% 0.05 230);
+    --ok: oklch(82% 0.15 155); --ok-bg: oklch(27% 0.06 155); --info: oklch(78% 0.1 285); --info-bg: oklch(27% 0.07 285); --warn: oklch(85% 0.12 85); --warn-bg: oklch(29% 0.05 75); --bad: oklch(76% 0.14 20); --bad-bg: oklch(28% 0.08 20); }
+</style>
+
+<h2>Which direction should the reef look start from?</h2>
+<p class="subtitle">Three family looks, each shown in light and dark on a Monti-style work list. Pick one (or tell me what to mix). Exact colors get tuned and contrast-checked later.</p>
+
+<template id="app"></template>
+
+<div class="options">
+  <div class="option" data-choice="tide" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content" style="width:100%">
+      <h3>Tide — dark deep-sea navigation, teal accent</h3>
+      <p>A sturdy dark sidebar (borrowed from Xenia) frames a calm, cool-neutral workspace. Teal carries actions. Reads "tool you live in all day".</p>
+      <div class="pair" data-look="tide"></div>
+    </div>
+  </div>
+  <div class="option" data-choice="lagoon" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content" style="width:100%">
+      <h3>Lagoon — light and airy, aqua with a coral highlight</h3>
+      <p>Warm sand canvas, light sidebar, aqua actions, a small coral accent in the brand mark. Closest to Monti's current softness, but warmer.</p>
+      <div class="pair" data-look="lag"></div>
+    </div>
+  </div>
+  <div class="option" data-choice="abyss" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content" style="width:100%">
+      <h3>Abyss — dark-first ink blue, bioluminescent cyan</h3>
+      <p>Designed dark first: near-black blue surfaces, glowing cyan accent. Light mode is crisp white and blue. Most distinctive; most "developer tool".</p>
+      <div class="pair" data-look="aby"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const app = (theme, mode) => `
+    <div><p class="lbl">${mode}</p>
+    <div class="rf ${theme}">
+      <div class="nav">
+        <div class="brand">reef<i>·</i>monti</div>
+        <div class="ni on">Work</div><div class="ni">Board</div><div class="ni">Agents</div><div class="ni">Settings</div>
+      </div>
+      <div class="main">
+        <div class="top"><h4>Work</h4><span><button class="ghost">Filter</button> <button class="btn">New ticket</button></span></div>
+        <div class="banner">2 agents haven't checked in for 10 minutes</div>
+        <div class="card">
+          <div class="row"><span class="t">Import GitHub milestones</span><span class="b ok">Done</span></div>
+          <div class="row sel"><span class="t">Narrow layout for board columns</span><span class="b run">In progress</span></div>
+          <div class="row"><span class="t">Pair worker with QR code</span><span class="b warn">Review</span></div>
+          <div class="row"><span class="t">Heartbeat timeout handling</span><span class="b bad">Blocked</span></div>
+        </div>
+        <div class="m">4 of 27 tickets · updated just now</div>
+      </div>
+    </div></div>`;
+  document.querySelectorAll('.pair[data-look]').forEach(el => {
+    const k = el.dataset.look;
+    el.innerHTML = app(k + '-l', 'Light') + app(k + '-d', 'Dark');
+  });
+})();
+</script>

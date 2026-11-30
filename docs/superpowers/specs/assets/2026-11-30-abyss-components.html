@@ -1,0 +1,128 @@
+<style>
+  .sheet { font-family: system-ui, sans-serif; font-size: 13px; background: var(--canvas); color: var(--ink); border: 1px solid var(--border); border-radius: 10px; padding: 16px; display: flex; flex-direction: column; gap: 16px; }
+  .sheet h5 { margin: 0 0 6px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-muted); }
+  .rowx { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn { font: inherit; font-weight: 600; font-size: 13px; min-height: 36px; padding: 0 14px; border-radius: 6px; border: 1px solid transparent; cursor: pointer; }
+  .btn.p { background: var(--accent); color: var(--on-accent); }
+  .btn.p.hover { background: var(--accent-hover); }
+  .btn.s { background: transparent; color: var(--accent-ink); border-color: var(--border-strong); }
+  .btn.d { background: var(--danger-surface); color: var(--danger-ink); border-color: var(--danger-border); }
+  .btn.off { opacity: .45; cursor: default; }
+  .btn.focus { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+  .badge { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; padding: 3px 8px; border-radius: 99px; border: 1px solid; }
+  .badge i { width: 6px; height: 6px; border-radius: 99px; background: currentColor; }
+  .t-neutral { color: var(--neutral-ink); background: var(--neutral-surface); border-color: var(--neutral-border); }
+  .t-active { color: var(--active-ink); background: var(--active-surface); border-color: var(--active-border); }
+  .t-success { color: var(--success-ink); background: var(--success-surface); border-color: var(--success-border); }
+  .t-attention { color: var(--attention-ink); background: var(--attention-surface); border-color: var(--attention-border); }
+  .t-danger { color: var(--danger-ink); background: var(--danger-surface); border-color: var(--danger-border); }
+  .t-awaiting { color: var(--awaiting-ink); background: var(--awaiting-surface); border-color: var(--awaiting-border); }
+  .shell { display: flex; min-height: 150px; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+  .shell .nav { width: 120px; background: var(--surface-navigation); color: var(--ink-navigation); padding: 10px 8px; display: flex; flex-direction: column; gap: 2px; border-right: 1px solid var(--border); }
+  .shell .brand { font-weight: 700; margin: 0 6px 8px; }
+  .shell .brand b { color: var(--accent); }
+  .shell .ni { padding: 5px 8px; border-radius: 5px; color: var(--ink-navigation-muted); font-size: 12px; }
+  .shell .ni { position: relative; padding-right: 18px; }
+  .shell .ni.on { background: var(--surface-selected); color: var(--ink-navigation); font-weight: 600; }
+  .shell .ni.on::before { content: ''; position: absolute; right: 8px; top: 50%; width: 5px; height: 5px; border-top: 2px solid var(--accent); border-right: 2px solid var(--accent); transform: translateY(-50%) rotate(45deg); }
+  .shell .body { flex: 1; background: var(--canvas); padding: 10px 12px; color: var(--ink-muted); font-size: 12px; }
+  .notice { border: 1px solid; border-radius: 6px; padding: 8px 10px; font-size: 12px; display: flex; gap: 8px; align-items: baseline; }
+  .notice strong { font-weight: 650; }
+  .toast { background: var(--surface-raised); color: var(--ink); border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; font-size: 12px; box-shadow: var(--elev); display: inline-flex; gap: 10px; align-items: center; }
+  .toast a { color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+  .field { display: flex; flex-direction: column; gap: 4px; font-size: 12px; flex: 1; min-width: 150px; }
+  .field label { font-weight: 600; }
+  .field .in { background: var(--surface); border: 1px solid var(--border-strong); border-radius: 6px; padding: 7px 9px; color: var(--ink); min-height: 20px; }
+  .field .in.ph { color: var(--ink-muted); }
+  .field .in.focus { border-color: var(--accent); outline: 2px solid var(--focus-ring); outline-offset: 1px; }
+  .field .in.err { border-color: var(--danger-ink); }
+  .field .help { color: var(--ink-muted); font-size: 11px; }
+  .field .help.err { color: var(--danger-ink); }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+  .panel .hd { display: flex; justify-content: space-between; align-items: center; font-weight: 650; }
+  .panel .sub { color: var(--ink-muted); font-size: 12px; }
+  .panel.raised { background: var(--surface-raised); box-shadow: var(--elev); }
+  .panel .code { font-family: ui-monospace, monospace; font-size: 11px; background: var(--surface-subtle); border-radius: 5px; padding: 6px 8px; color: var(--ink); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .modes .lbl { font-size: 12px; opacity: .65; margin: 0 0 6px; }
+
+  .ab-d { --canvas: oklch(15% 0.03 265); --surface: oklch(19% 0.035 265); --surface-subtle: oklch(17% 0.03 265); --surface-raised: oklch(23% 0.04 265); --surface-selected: oklch(24% 0.05 235); --surface-navigation: oklch(12% 0.03 265);
+    --ink: oklch(93% 0.015 240); --ink-muted: oklch(72% 0.03 250); --ink-navigation: oklch(93% 0.015 240); --ink-navigation-muted: oklch(68% 0.04 250);
+    --border: oklch(27% 0.04 265); --border-strong: oklch(40% 0.05 260); --focus-ring: oklch(84% 0.14 200);
+    --accent: oklch(82% 0.13 205); --accent-hover: oklch(88% 0.12 205); --accent-ink: oklch(85% 0.12 205); --on-accent: oklch(15% 0.03 265);
+    --elev: 0 6px 20px oklch(5% 0.02 265 / .6);
+    --neutral-ink: oklch(80% 0.02 255); --neutral-surface: oklch(24% 0.02 260); --neutral-border: oklch(34% 0.03 260);
+    --active-ink: oklch(80% 0.1 270); --active-surface: oklch(25% 0.06 270); --active-border: oklch(36% 0.09 270);
+    --success-ink: oklch(82% 0.15 155); --success-surface: oklch(25% 0.05 155); --success-border: oklch(36% 0.08 155);
+    --attention-ink: oklch(85% 0.12 85); --attention-surface: oklch(27% 0.05 75); --attention-border: oklch(38% 0.07 75);
+    --danger-ink: oklch(77% 0.14 22); --danger-surface: oklch(26% 0.07 22); --danger-border: oklch(38% 0.1 22);
+    --awaiting-ink: oklch(80% 0.13 330); --awaiting-surface: oklch(26% 0.07 330); --awaiting-border: oklch(38% 0.1 330); }
+  .ab-l { --canvas: oklch(98% 0.004 260); --surface: #fff; --surface-subtle: oklch(96.5% 0.006 260); --surface-raised: #fff; --surface-selected: oklch(94.5% 0.03 215); --surface-navigation: oklch(98% 0.004 260);
+    --ink: oklch(22% 0.04 265); --ink-muted: oklch(48% 0.03 265); --ink-navigation: oklch(22% 0.04 265); --ink-navigation-muted: oklch(46% 0.03 265);
+    --border: oklch(91% 0.01 260); --border-strong: oklch(76% 0.02 260); --focus-ring: oklch(58% 0.14 220);
+    --accent: oklch(48% 0.13 230); --accent-hover: oklch(42% 0.13 232); --accent-ink: oklch(45% 0.12 230); --on-accent: #fff;
+    --elev: 0 6px 18px oklch(30% 0.04 265 / .14);
+    --neutral-ink: oklch(45% 0.025 260); --neutral-surface: oklch(95.5% 0.008 260); --neutral-border: oklch(88% 0.012 260);
+    --active-ink: oklch(45% 0.15 270); --active-surface: oklch(95% 0.03 270); --active-border: oklch(87% 0.05 270);
+    --success-ink: oklch(43% 0.11 150); --success-surface: oklch(95% 0.04 150); --success-border: oklch(86% 0.06 150);
+    --attention-ink: oklch(46% 0.1 65); --attention-surface: oklch(96% 0.05 85); --attention-border: oklch(87% 0.08 80);
+    --danger-ink: oklch(49% 0.17 22); --danger-surface: oklch(95.5% 0.03 20); --danger-border: oklch(87% 0.06 20);
+    --awaiting-ink: oklch(47% 0.16 330); --awaiting-surface: oklch(95.5% 0.03 330); --awaiting-border: oklch(87% 0.06 330); }
+</style>
+
+<h2>Reef components in Abyss — v4</h2>
+<p class="subtitle">The seven shared components, dark (designed first) beside light. Colors are first-pass; contrast gets checked by Airframe invariants in the build. Change: selected sidebar items now show a chevron at the right edge instead of an accent bar.</p>
+
+<div class="modes" id="modes"></div>
+
+<script>
+(function () {
+  const sheet = (cls, label) => `
+  <div><p class="lbl">${label}</p>
+  <div class="sheet ${cls}">
+    <div><h5>App shell · navigation + brand slot</h5>
+      <div class="shell">
+        <div class="nav"><div class="brand">reef <b>·</b> xenia</div>
+          <div class="ni on">Agents</div><div class="ni">Jobs</div><div class="ni">Workers</div><div class="ni">Settings</div></div>
+        <div class="body">Page content sits on the canvas…</div>
+      </div></div>
+
+    <div><h5>Buttons · primary, secondary, danger</h5>
+      <div class="rowx"><button class="btn p">Allow once</button><button class="btn p hover">Hover</button><button class="btn s">Deny</button><button class="btn d">Revoke worker</button></div>
+      <div class="rowx" style="margin-top:8px"><button class="btn p focus">Keyboard focus</button><button class="btn p off">Unavailable</button></div></div>
+
+    <div><h5>Status badges · six meanings</h5>
+      <div class="rowx">
+        <span class="badge t-neutral"><i></i>idle</span>
+        <span class="badge t-active"><i></i>running</span>
+        <span class="badge t-success"><i></i>succeeded</span>
+        <span class="badge t-attention"><i></i>needs review</span>
+        <span class="badge t-danger"><i></i>failed</span>
+        <span class="badge t-awaiting"><i></i>awaiting approval</span>
+      </div></div>
+
+    <div><h5>Notices · banner and toast</h5>
+      <div style="display:flex;flex-direction:column;gap:6px">
+        <div class="notice t-attention"><strong>2 workers offline.</strong> Jobs will queue until one reconnects.</div>
+        <div class="notice t-danger"><strong>Pairing failed.</strong> The code expired; scan a new one.</div>
+        <div class="notice t-awaiting"><strong>Agent question.</strong> Claude is waiting for your answer.</div>
+        <div><span class="toast">Ticket moved to Review <a href="#">Undo</a></span></div>
+      </div></div>
+
+    <div><h5>Form fields · default, focused, error</h5>
+      <div class="rowx" style="align-items:flex-start">
+        <div class="field"><label>Repository</label><div class="in ph">owner/name</div><span class="help">GitHub owner and repo</span></div>
+        <div class="field"><label>Follow-up</label><div class="in focus">Continue with the tests|</div><span class="help">Sent to the same session</span></div>
+        <div class="field"><label>Worker name</label><div class="in err">mac mini</div><span class="help err">Use letters, digits and dashes</span></div>
+      </div></div>
+
+    <div><h5>Panels · flat and raised</h5>
+      <div class="two">
+        <div class="panel"><div class="hd">Fix heartbeat timeout <span class="badge t-active"><i></i>running</span></div><div class="sub">monti · worktree agent-7 · 4m</div><div class="code">cargo test -p monti-api</div></div>
+        <div class="panel raised"><div class="hd">Allow shell command?</div><div class="sub">Raised: dialogs, menus, popovers</div><div class="rowx"><button class="btn s">Deny</button><button class="btn p">Allow once</button></div></div>
+      </div></div>
+  </div></div>`;
+  document.getElementById('modes').innerHTML = sheet('ab-d', 'Dark') + sheet('ab-l', 'Light');
+})();
+</script>
