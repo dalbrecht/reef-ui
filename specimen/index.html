@@ -7,10 +7,14 @@
   <title>Abyss specimen</title>
   <link rel="stylesheet" href="generated/tokens.css">
   <link rel="stylesheet" href="specimen.css">
+  <script src="appearance.js"></script>
 </head>
 <body>
   <main class="specimen">
-    <h1>Abyss</h1>
+    <header class="specimen-header">
+      <h1>Abyss</h1>
+      <button type="button" class="button button--secondary" id="appearance-toggle">Appearance: system</button>
+    </header>
     <section class="roles" aria-labelledby="roles-title">
       <h2 id="roles-title">Roles</h2>
       <h3>Surfaces</h3>
@@ -64,6 +68,88 @@
         <li class="swatch"><span class="swatch-chip" style="background: var(--status-awaiting-you-surface)"></span><code>status-awaiting-you-surface</code></li>
         <li class="swatch"><span class="swatch-chip" style="background: var(--status-awaiting-you-border)"></span><code>status-awaiting-you-border</code></li>
       </ul>
+    </section>
+
+    <section class="components" aria-labelledby="components-title">
+      <h2 id="components-title">Components</h2>
+
+      <h3>App shell · navigation and brand slot</h3>
+      <div class="app-shell">
+        <nav class="nav" aria-label="Specimen">
+          <p class="brand">reef <span class="brand-mark">·</span> specimen</p>
+          <a class="nav-item" href="#components-title" aria-current="page">Agents</a>
+          <a class="nav-item" href="#components-title">Jobs</a>
+          <a class="nav-item" href="#components-title">Workers</a>
+          <a class="nav-item" href="#components-title">Settings</a>
+        </nav>
+        <div class="app-shell-body">Page content sits on the canvas.</div>
+      </div>
+
+      <h3>Buttons · primary, secondary, danger</h3>
+      <div class="row">
+        <button type="button" class="button button--primary">Allow once</button>
+        <button type="button" class="button button--primary is-hover">Hover</button>
+        <button type="button" class="button button--secondary">Deny</button>
+        <button type="button" class="button button--danger">Revoke worker</button>
+      </div>
+      <div class="row">
+        <button type="button" class="button button--primary is-focus">Keyboard focus</button>
+        <button type="button" class="button button--primary" disabled>Unavailable</button>
+      </div>
+
+      <h3>Status badges · six meanings</h3>
+      <div class="row">
+        <span class="badge badge--neutral">idle</span>
+        <span class="badge badge--active">running</span>
+        <span class="badge badge--success">succeeded</span>
+        <span class="badge badge--attention">needs review</span>
+        <span class="badge badge--danger">failed</span>
+        <span class="badge badge--awaiting-you">awaiting approval</span>
+      </div>
+
+      <h3>Notices · banner and toast</h3>
+      <div class="stack">
+        <p class="notice notice--attention"><strong>2 workers offline.</strong> Jobs will queue until one reconnects.</p>
+        <p class="notice notice--danger"><strong>Pairing failed.</strong> The code expired; scan a new one.</p>
+        <p class="notice notice--awaiting-you"><strong>Agent question.</strong> Claude is waiting for your answer.</p>
+        <div><p class="toast" role="status">Ticket moved to Review <button type="button" class="toast-action">Undo</button></p></div>
+      </div>
+
+      <h3>Form fields · default, focused, error</h3>
+      <div class="row row--top">
+        <div class="field">
+          <label class="field-label" for="field-repository">Repository</label>
+          <input class="field-input" id="field-repository" type="text" placeholder="owner/name" aria-describedby="field-repository-help">
+          <span class="field-help" id="field-repository-help">GitHub owner and repo</span>
+        </div>
+        <div class="field">
+          <label class="field-label" for="field-follow-up">Follow-up</label>
+          <input class="field-input is-focus" id="field-follow-up" type="text" value="Continue with the tests" aria-describedby="field-follow-up-help">
+          <span class="field-help" id="field-follow-up-help">Sent to the same session</span>
+        </div>
+        <div class="field">
+          <label class="field-label" for="field-worker">Worker name</label>
+          <input class="field-input" id="field-worker" type="text" value="mac mini" aria-invalid="true" aria-describedby="field-worker-help">
+          <span class="field-help" id="field-worker-help">Use letters, digits and dashes</span>
+        </div>
+      </div>
+
+      <h3>Panels · flat and raised</h3>
+      <div class="panels">
+        <div class="panel">
+          <div class="panel-header">Fix heartbeat timeout <span class="badge badge--active">running</span></div>
+          <p class="panel-sub">monti · worktree agent-7 · 4m</p>
+          <code class="panel-code">cargo test -p monti-api</code>
+        </div>
+        <div class="panel panel--raised" role="group" aria-label="Allow shell command?">
+          <div class="panel-header">Allow shell command?</div>
+          <p class="panel-sub">Raised: dialogs, menus, popovers</p>
+          <div class="row">
+            <button type="button" class="button button--secondary">Deny</button>
+            <button type="button" class="button button--primary">Allow once</button>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 </body>
