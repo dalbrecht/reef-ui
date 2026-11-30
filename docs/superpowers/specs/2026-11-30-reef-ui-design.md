@@ -244,7 +244,7 @@ component must be; Airframe records do not restate it.
 | `notice` | Banner: tone ink/surface/border, `radius-medium`, bold lead phrase then sentence. Toast: `surface-raised`, `ink`, `border`, `elevation-raised`, optional single action in `accent-ink`. Toasts never use status fills. |
 | `form-field` | Label above in `weight-strong`; input on `surface` with `border-strong`; focus: `accent` border + `focus-ring`; error: `status-danger-ink` border and help text; help text in `ink-muted`, `text-compact`. |
 | `panel` | Flat: `surface`, `border`, `radius-large`. Raised (dialogs, menus, popovers): `surface-raised` + `elevation-raised`, over `scrim` when modal. Code inside panels uses `font-code` on `surface-subtle`. |
-| `focus-ring` | Every interactive element shows `focus-ring` at `focus-width`, `focus-offset` on keyboard focus (`:focus-visible`), never on pointer focus alone; never removed without replacement. |
+| `focus-ring` | Every interactive element shows `focus-ring` at `focus-width`, `focus-offset` on keyboard focus (`:focus-visible`), never on pointer focus alone; never removed without replacement. Offset is `focus-offset` outside the element, except inside clipped containers such as navigation, where the ring is inset (negative `focus-offset`), and on text inputs, where it is `border-width` so the ring hugs the field. |
 
 ## 8 · Specimen
 

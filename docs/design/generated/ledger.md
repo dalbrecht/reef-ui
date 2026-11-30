@@ -26,7 +26,7 @@ One row per pattern. Read its row before changing the UI it names.
 
 ### Focus ring
 
-- Specimen: Every interactive element shows `focus-ring` at `focus-width`, `focus-offset` on keyboard focus (`:focus-visible`), never on pointer focus alone; never removed without replacement.
+- Specimen: Every interactive element shows `focus-ring` at `focus-width`, `focus-offset` on keyboard focus (`:focus-visible`), never on pointer focus alone; never removed without replacement. Offset is `focus-offset` outside the element, except inside clipped containers such as navigation, where the ring is inset (negative `focus-offset`), and on text inputs, where it is `border-width` so the ring hugs the field.
 
 ### Form field
 
