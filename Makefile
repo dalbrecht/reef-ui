@@ -13,4 +13,4 @@ ui-tools: ## Install the pinned Airframe and Gantry CLIs (requires Go 1.27+)
 	bash scripts/uijig.sh install
 
 test: ## Run the Node test suite (no npm dependencies)
-	node --test tests/
+	node --test 'tests/*.test.mjs'
