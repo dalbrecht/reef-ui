@@ -142,6 +142,48 @@
   bg: surface-navigation
   min: 3
   forEach: [appearance]
+- id: status-danger-ink-on-surface
+  kind: contrast
+  fg: status-danger-ink
+  bg: surface
+  min: 4.5
+  forEach: [appearance]
+- id: status-danger-ink-on-canvas
+  kind: contrast
+  fg: status-danger-ink
+  bg: canvas
+  min: 4.5
+  forEach: [appearance]
+- id: accent-ink-on-surface-raised
+  kind: contrast
+  fg: accent-ink
+  bg: surface-raised
+  min: 4.5
+  forEach: [appearance]
+- id: ink-muted-on-surface-raised
+  kind: contrast
+  fg: ink-muted
+  bg: surface-raised
+  min: 4.5
+  forEach: [appearance]
+- id: focus-ring-on-surface-raised
+  kind: contrast
+  fg: focus-ring
+  bg: surface-raised
+  min: 3
+  forEach: [appearance]
+- id: focus-ring-on-surface-navigation
+  kind: contrast
+  fg: focus-ring
+  bg: surface-navigation
+  min: 3
+  forEach: [appearance]
+- id: focus-ring-on-surface-selected
+  kind: contrast
+  fg: focus-ring
+  bg: surface-selected
+  min: 3
+  forEach: [appearance]
 - id: accent-same-hue
   kind: same-hue-across-appearances
   tokens: [accent, accent-hover, accent-ink, focus-ring]
