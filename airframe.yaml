@@ -1,0 +1,21 @@
+version: 1
+content: design-system
+modes:
+  appearance:
+    values: [light, dark]
+    base: light
+    binding: runtime
+    web:
+      light: ":root[data-appearance='light']"
+      dark:
+        - "@media (prefers-color-scheme: dark) :root:not([data-appearance='light'])"
+        - ":root[data-appearance='dark']"
+platforms:
+  web:
+    emit: [css, json]
+    out:
+      css: specimen/generated/tokens.css
+      json: generated/tokens.json
+    consumers:
+      - specimen/**/*.css
+      - specimen/**/*.html

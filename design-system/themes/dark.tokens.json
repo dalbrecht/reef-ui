@@ -1,0 +1,121 @@
+{
+  "$extensions": {
+    "com.c65llc.airframe": {
+      "mode": "appearance:dark"
+    }
+  },
+  "canvas": {
+    "$value": "{abyss-150}"
+  },
+  "surface": {
+    "$value": "{abyss-190}"
+  },
+  "surface-subtle": {
+    "$value": "{abyss-170}"
+  },
+  "surface-raised": {
+    "$value": "{abyss-230}"
+  },
+  "surface-selected": {
+    "$value": "{cyan-240}"
+  },
+  "surface-navigation": {
+    "$value": "{abyss-120}"
+  },
+  "scrim": {
+    "$value": "{abyss-50-a60}"
+  },
+  "ink": {
+    "$value": "{tide-930}"
+  },
+  "ink-muted": {
+    "$value": "{tide-720}"
+  },
+  "ink-navigation": {
+    "$value": "{tide-930}"
+  },
+  "ink-navigation-muted": {
+    "$value": "{tide-680}"
+  },
+  "on-accent": {
+    "$value": "{abyss-150}"
+  },
+  "accent": {
+    "$value": "{cyan-820}"
+  },
+  "accent-hover": {
+    "$value": "{cyan-880}"
+  },
+  "accent-ink": {
+    "$value": "{cyan-850}"
+  },
+  "border": {
+    "$value": "{abyss-270}"
+  },
+  "border-strong": {
+    "$value": "{abyss-500}"
+  },
+  "focus-ring": {
+    "$value": "{cyan-840}"
+  },
+  "status-neutral-ink": {
+    "$value": "{abyss-800}"
+  },
+  "status-neutral-surface": {
+    "$value": "{abyss-240}"
+  },
+  "status-neutral-border": {
+    "$value": "{abyss-340}"
+  },
+  "status-active-ink": {
+    "$value": "{violet-800}"
+  },
+  "status-active-surface": {
+    "$value": "{violet-250}"
+  },
+  "status-active-border": {
+    "$value": "{violet-360}"
+  },
+  "status-success-ink": {
+    "$value": "{green-820}"
+  },
+  "status-success-surface": {
+    "$value": "{green-250}"
+  },
+  "status-success-border": {
+    "$value": "{green-360}"
+  },
+  "status-attention-ink": {
+    "$value": "{amber-850}"
+  },
+  "status-attention-surface": {
+    "$value": "{amber-270}"
+  },
+  "status-attention-border": {
+    "$value": "{amber-380}"
+  },
+  "status-danger-ink": {
+    "$value": "{red-770}"
+  },
+  "status-danger-surface": {
+    "$value": "{red-260}"
+  },
+  "status-danger-border": {
+    "$value": "{red-380}"
+  },
+  "status-awaiting-you-ink": {
+    "$value": "{orchid-800}"
+  },
+  "status-awaiting-you-surface": {
+    "$value": "{orchid-260}"
+  },
+  "status-awaiting-you-border": {
+    "$value": "{orchid-380}"
+  },
+  "elevation-raised": {
+    "$value": "{shadow-raised-dark}"
+  },
+  "elevation-drag": {
+    "$value": "{shadow-drag-dark}"
+  }
+}

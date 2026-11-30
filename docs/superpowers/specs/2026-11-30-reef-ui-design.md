@@ -107,13 +107,16 @@ builder check)*:
 modes:
   appearance:
     values: [light, dark]
+    base: light
     binding: runtime
     web:
-      light: [":root", ":root[data-appearance='light']"]
+      light: ":root[data-appearance='light']"
       dark:
         - "@media (prefers-color-scheme: dark) :root:not([data-appearance='light'])"
         - ":root[data-appearance='dark']"
 ```
+
+Airframe writes base values to `:root` only, so forcing light works by the dark block excluding `[data-appearance='light']`.
 
 This lets the specimen toggle appearance without restating any value, and
 gives the apps a manual override for free if they ever want one; an app that

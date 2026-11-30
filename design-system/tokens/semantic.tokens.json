@@ -1,0 +1,587 @@
+{
+  "canvas": {
+    "$type": "color",
+    "$value": "{abyss-980}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "surface": {
+    "$type": "color",
+    "$value": "{white}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "surface-subtle": {
+    "$type": "color",
+    "$value": "{abyss-965}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "surface-raised": {
+    "$type": "color",
+    "$value": "{white}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "surface-selected": {
+    "$type": "color",
+    "$value": "{cyan-945}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "surface-navigation": {
+    "$type": "color",
+    "$value": "{abyss-980}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "scrim": {
+    "$type": "color",
+    "$value": "{abyss-300-a40}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "ink": {
+    "$type": "color",
+    "$value": "{abyss-220}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "ink-muted": {
+    "$type": "color",
+    "$value": "{abyss-480}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "ink-navigation": {
+    "$type": "color",
+    "$value": "{abyss-220}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "ink-navigation-muted": {
+    "$type": "color",
+    "$value": "{abyss-460}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "on-accent": {
+    "$type": "color",
+    "$value": "{white}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "accent": {
+    "$type": "color",
+    "$value": "{cyan-480}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "accent-hover": {
+    "$type": "color",
+    "$value": "{cyan-420}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "accent-ink": {
+    "$type": "color",
+    "$value": "{cyan-450}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "border": {
+    "$type": "color",
+    "$value": "{abyss-910}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "border-strong": {
+    "$type": "color",
+    "$value": "{abyss-660}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "focus-ring": {
+    "$type": "color",
+    "$value": "{cyan-580}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-neutral-ink": {
+    "$type": "color",
+    "$value": "{abyss-450}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-neutral-surface": {
+    "$type": "color",
+    "$value": "{abyss-955}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-neutral-border": {
+    "$type": "color",
+    "$value": "{abyss-880}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-active-ink": {
+    "$type": "color",
+    "$value": "{violet-450}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-active-surface": {
+    "$type": "color",
+    "$value": "{violet-950}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-active-border": {
+    "$type": "color",
+    "$value": "{violet-870}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-success-ink": {
+    "$type": "color",
+    "$value": "{green-430}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-success-surface": {
+    "$type": "color",
+    "$value": "{green-950}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-success-border": {
+    "$type": "color",
+    "$value": "{green-860}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-attention-ink": {
+    "$type": "color",
+    "$value": "{ochre-460}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-attention-surface": {
+    "$type": "color",
+    "$value": "{amber-960}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-attention-border": {
+    "$type": "color",
+    "$value": "{amber-870}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-danger-ink": {
+    "$type": "color",
+    "$value": "{red-490}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-danger-surface": {
+    "$type": "color",
+    "$value": "{red-955}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-danger-border": {
+    "$type": "color",
+    "$value": "{red-870}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-awaiting-you-ink": {
+    "$type": "color",
+    "$value": "{orchid-470}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-awaiting-you-surface": {
+    "$type": "color",
+    "$value": "{orchid-955}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "status-awaiting-you-border": {
+    "$type": "color",
+    "$value": "{orchid-870}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "elevation-raised": {
+    "$type": "shadow",
+    "$value": "{shadow-raised-light}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "elevation-drag": {
+    "$type": "shadow",
+    "$value": "{shadow-drag-light}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "space-xs": {
+    "$type": "dimension",
+    "$value": "{space-1}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "space-sm": {
+    "$type": "dimension",
+    "$value": "{space-2}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "space-md": {
+    "$type": "dimension",
+    "$value": "{space-3}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "space-lg": {
+    "$type": "dimension",
+    "$value": "{space-4}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "space-xl": {
+    "$type": "dimension",
+    "$value": "{space-6}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "page-inset": {
+    "$type": "dimension",
+    "$value": "{space-6}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "radius-small": {
+    "$type": "dimension",
+    "$value": "{round-4}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "radius-medium": {
+    "$type": "dimension",
+    "$value": "{round-6}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "radius-large": {
+    "$type": "dimension",
+    "$value": "{round-8}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "radius-pill": {
+    "$type": "dimension",
+    "$value": "{round-full}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "border-width": {
+    "$type": "dimension",
+    "$value": "{line-1}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "focus-width": {
+    "$type": "dimension",
+    "$value": "{line-2}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "focus-offset": {
+    "$type": "dimension",
+    "$value": "{line-2}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "control-target": {
+    "$type": "dimension",
+    "$value": "{size-44}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "control-height": {
+    "$type": "dimension",
+    "$value": "{size-36}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "font-body": {
+    "$type": "fontFamily",
+    "$value": "{typeface-system}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "font-code": {
+    "$type": "fontFamily",
+    "$value": "{typeface-mono}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "text-compact": {
+    "$type": "dimension",
+    "$value": "{font-size-11}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "text-small": {
+    "$type": "dimension",
+    "$value": "{font-size-12}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "text-body": {
+    "$type": "dimension",
+    "$value": "{font-size-14}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "text-title": {
+    "$type": "dimension",
+    "$value": "{font-size-18}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "weight-regular": {
+    "$type": "fontWeight",
+    "$value": "{weight-400}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "weight-strong": {
+    "$type": "fontWeight",
+    "$value": "{weight-600}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "weight-heading": {
+    "$type": "fontWeight",
+    "$value": "{weight-650}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "opacity-unavailable": {
+    "$type": "number",
+    "$value": "{opacity-45}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "motion-fast": {
+    "$type": "duration",
+    "$value": "{duration-120}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  },
+  "motion-normal": {
+    "$type": "duration",
+    "$value": "{duration-200}",
+    "$extensions": {
+      "com.c65llc.airframe": {
+        "tier": "semantic"
+      }
+    }
+  }
+}
