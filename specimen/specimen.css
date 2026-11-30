@@ -82,6 +82,85 @@ h3 {
   font-size: var(--text-compact);
 }
 
+/* Non-colour roles: one labelled sample per space, shape, size, type and effect role. */
+h4 {
+  margin: var(--space-lg) 0 var(--space-sm);
+  font-size: var(--text-compact);
+  font-weight: var(--weight-strong);
+  color: var(--ink-muted);
+}
+
+.measures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.measure {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: flex-start;
+  padding: var(--space-sm);
+  background: var(--surface);
+  color: var(--ink);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-medium);
+}
+
+.measure code {
+  font-family: var(--font-code);
+  font-size: var(--text-compact);
+}
+
+.measure-bar {
+  display: block;
+  height: var(--space-sm);
+  background: var(--accent);
+  border-radius: var(--radius-small);
+}
+
+.measure-box {
+  display: block;
+  width: var(--control-height);
+  height: var(--control-height);
+  box-sizing: border-box;
+  background: var(--surface-subtle);
+  border: var(--border-width) solid var(--border-strong);
+}
+
+.measure-ring {
+  margin: var(--space-xs);
+  outline: var(--focus-width) solid var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.measure-box--raised {
+  background: var(--surface-raised);
+  border-color: var(--border);
+}
+
+.measure-box--fill {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.measure-motion {
+  transition-property: transform;
+  transition-timing-function: ease-out;
+}
+
+.measure:hover .measure-motion {
+  transform: translateX(var(--control-target));
+}
+
+.measure-text {
+  line-height: 1.2;
+}
+
 /* Components: the seven shared reef components, every state from the mockup. */
 .components {
   margin-top: var(--space-xl);
@@ -120,7 +199,6 @@ h3 {
 .nav {
   display: flex;
   flex-direction: column;
-  gap: var(--space-xs);
   width: 10rem;
   padding: var(--space-md) var(--space-sm);
   background: var(--surface-navigation);
@@ -139,6 +217,10 @@ h3 {
 
 .nav-item {
   position: relative;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  min-height: var(--control-target);
   padding: var(--space-xs) calc(var(--space-lg) + var(--space-xs)) var(--space-xs) var(--space-sm);
   border-radius: var(--radius-small);
   color: var(--ink-navigation-muted);
@@ -163,8 +245,8 @@ h3 {
   right: var(--space-sm);
   width: var(--space-xs);
   height: var(--space-xs);
-  border-top: var(--focus-width) solid var(--accent);
-  border-right: var(--focus-width) solid var(--accent);
+  border-top: calc(var(--border-width) * 2) solid var(--accent);
+  border-right: calc(var(--border-width) * 2) solid var(--accent);
   transform: translateY(-50%) rotate(45deg);
 }
 
@@ -326,6 +408,7 @@ h3 {
 }
 
 .toast-action {
+  position: relative;
   padding: 0;
   background: transparent;
   color: var(--accent-ink);
@@ -333,6 +416,17 @@ h3 {
   font: inherit;
   font-weight: var(--weight-strong);
   cursor: pointer;
+}
+
+/* Hit area: control-target square at least, centred on the label; no paint. */
+.toast-action::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100%, var(--control-target));
+  height: var(--control-target);
+  transform: translate(-50%, -50%);
 }
 
 .toast-action:hover {
