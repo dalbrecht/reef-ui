@@ -21,3 +21,5 @@ Open `specimen/index.html` directly in a browser (a `file://` URL works; no serv
 ## Consuming reef-ui
 
 Apps will consume reef-ui through Airframe `extends` as a pinned, read-only base layer. That is project 2 of 5 and is not yet available.
+
+Airframe does not emit `color-scheme`: an app that sets `data-appearance` must set `color-scheme` to follow it (`light dark` by default, `light` or `dark` when forced), as `specimen/specimen.css` does, so form controls and scrollbars match.
