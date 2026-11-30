@@ -1,0 +1,6 @@
+id: focus-ring
+noun: Focus ring
+ruling: '@ruling:focus-ring'
+shared: true
+implementations:
+  web: specimen/index.html

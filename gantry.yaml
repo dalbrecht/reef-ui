@@ -1,0 +1,36 @@
+version: 1
+content: docs/design
+platforms:
+  web:
+    label: Specimen
+    tests: [tests/*.test.mjs]
+appearances: [light, dark]
+rulings:
+  owners: [os, system, split]
+  required: [noun, owner, cells, assertion]
+gates:
+  airframe:
+    run: bash scripts/uijig.sh airframe lint --format gate
+    checks:
+      - accent-flip
+      - component-incomplete
+      - component-unruled
+      - contrast-below
+      - dimension-below
+      - emitted-stale
+      - exemption-without-reason
+      - fallback-literal
+      - hue-reserved
+      - literal-in-semantic
+      - not-formatted
+      - prefix-multiple-hues
+      - primitive-read-by-consumer
+      - reference-undeclared
+      - tier-violation
+      - token-owner-violation
+      - token-unclassified
+  specimen:
+    run: node scripts/check-specimen.mjs
+    checks: [palette, nav-chevron, focus-visible, badge-text]
+lint:
+  citations: [design-system/components/*.yaml]

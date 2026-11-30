@@ -1,0 +1,6 @@
+id: form-field
+noun: Form field
+ruling: '@ruling:form-field'
+shared: true
+implementations:
+  web: specimen/index.html

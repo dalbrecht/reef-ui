@@ -1,0 +1,6 @@
+id: app-shell
+noun: App shell
+ruling: '@ruling:app-shell'
+shared: true
+implementations:
+  web: specimen/index.html

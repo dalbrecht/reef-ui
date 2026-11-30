@@ -1,0 +1,6 @@
+id: button
+noun: Button
+ruling: '@ruling:button'
+shared: true
+implementations:
+  web: specimen/index.html

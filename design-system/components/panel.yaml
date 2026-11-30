@@ -1,0 +1,6 @@
+id: panel
+noun: Panel
+ruling: '@ruling:panel'
+shared: true
+implementations:
+  web: specimen/index.html

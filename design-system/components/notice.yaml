@@ -1,0 +1,6 @@
+id: notice
+noun: Notice
+ruling: '@ruling:notice'
+shared: true
+implementations:
+  web: specimen/index.html

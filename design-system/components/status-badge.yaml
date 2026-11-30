@@ -1,0 +1,6 @@
+id: status-badge
+noun: Status badge
+ruling: '@ruling:status-badge'
+shared: true
+implementations:
+  web: specimen/index.html
