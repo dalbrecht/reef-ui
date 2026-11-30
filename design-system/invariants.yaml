@@ -147,9 +147,9 @@
   tokens: [accent, accent-hover, accent-ink, focus-ring]
 - id: accent-hue-reserved
   kind: hue-reserved
-  hue: 212
+  hue: 224
   tolerance: 20
-  only: [accent, accent-hover, accent-ink, focus-ring, surface-selected, "cyan-*"]
+  only: [accent, accent-hover, accent-ink, focus-ring, surface-selected, "azure-*"]
 - id: control-target
   kind: min-dimension
   match: control-target

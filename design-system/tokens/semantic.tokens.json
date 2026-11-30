@@ -37,7 +37,7 @@
   },
   "surface-selected": {
     "$type": "color",
-    "$value": "{cyan-945}",
+    "$value": "{azure-945}",
     "$extensions": {
       "com.c65llc.airframe": {
         "tier": "semantic"
@@ -109,7 +109,7 @@
   },
   "accent": {
     "$type": "color",
-    "$value": "{cyan-480}",
+    "$value": "{azure-480}",
     "$extensions": {
       "com.c65llc.airframe": {
         "tier": "semantic"
@@ -118,7 +118,7 @@
   },
   "accent-hover": {
     "$type": "color",
-    "$value": "{cyan-420}",
+    "$value": "{azure-420}",
     "$extensions": {
       "com.c65llc.airframe": {
         "tier": "semantic"
@@ -127,7 +127,7 @@
   },
   "accent-ink": {
     "$type": "color",
-    "$value": "{cyan-450}",
+    "$value": "{azure-450}",
     "$extensions": {
       "com.c65llc.airframe": {
         "tier": "semantic"
@@ -154,7 +154,7 @@
   },
   "focus-ring": {
     "$type": "color",
-    "$value": "{cyan-580}",
+    "$value": "{azure-580}",
     "$extensions": {
       "com.c65llc.airframe": {
         "tier": "semantic"

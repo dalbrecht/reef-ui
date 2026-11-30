@@ -159,8 +159,11 @@ Status tones (ink / surface / border):
 
 Note the accent hue shifts 205 → 230 between dark and light in the mockup. The
 `same-hue-across-appearances` invariant (§6) forbids that (limit 1°). **Builder's
-call:** settle on one accent hue (in the 210–220 range) for both appearances
-and tune lightness/chroma to keep the look; verify against the mockup.
+call:** settle on one accent hue (in the 220–228 range) for both appearances
+and tune lightness/chroma to keep the look; verify against the mockup. In-gamut light accents at
+210–220 render teal, while the approved mockup's light accent renders deep blue
+and its dark accent cyan, so the range is 220–228 and 224 serves both (every
+primitive stays inside sRGB).
 
 Primitives are named by hue family so `prefix-multiple-hues` (≤ 8° of hue per
 name prefix) holds. The ranges above span more than 8° in places (attention
@@ -219,7 +222,7 @@ Contrast ≥ 3.0 (non-text UI): `focus-ring`/`canvas`, `focus-ring`/`surface`,
 
 Hue rules:
 - `same-hue-across-appearances` on `accent`, `accent-hover`, `accent-ink`, `focus-ring`.
-- `hue-reserved` on the **accent hue** (tolerance 20°), `only: [accent, accent-hover, accent-ink, focus-ring, surface-selected]` and the primitives they alias. Intent: nothing but the accent family may look like the accent, so no status tone (in particular `active` at 270° and `awaiting-you` at 330°) can be mistaken for "clickable". `surface-selected` moves onto the accent hue (selection is an accent-family tint). *(My call, from the builder check: Airframe's `hue-reserved` flags every chromatic token near the reserved hue, so reserving the status hues would have flagged the whole ink-blue neutral family.)* `hue-reserved` checks every appearance regardless of `forEach`.
+- `hue-reserved` on the **accent hue** (224°, one hue in 220–228 for both appearances; tolerance 20°), `only: [accent, accent-hover, accent-ink, focus-ring, surface-selected]` and the primitives they alias. Intent: nothing but the accent family may look like the accent, so no status tone (in particular `active` at 270° and `awaiting-you` at 330°) can be mistaken for "clickable". `surface-selected` moves onto the accent hue (selection is an accent-family tint). *(My call, from the builder check: Airframe's `hue-reserved` flags every chromatic token near the reserved hue, so reserving the status hues would have flagged the whole ink-blue neutral family.)* `hue-reserved` checks every appearance regardless of `forEach`.
 
 Dimension: `min-dimension` on `control-target` ≥ 44px.
 

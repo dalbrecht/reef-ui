@@ -17,7 +17,7 @@
     "$value": "{abyss-230}"
   },
   "surface-selected": {
-    "$value": "{cyan-240}"
+    "$value": "{azure-240}"
   },
   "surface-navigation": {
     "$value": "{abyss-120}"
@@ -41,13 +41,13 @@
     "$value": "{abyss-150}"
   },
   "accent": {
-    "$value": "{cyan-820}"
+    "$value": "{azure-820}"
   },
   "accent-hover": {
-    "$value": "{cyan-880}"
+    "$value": "{azure-880}"
   },
   "accent-ink": {
-    "$value": "{cyan-850}"
+    "$value": "{azure-850}"
   },
   "border": {
     "$value": "{abyss-270}"
@@ -56,7 +56,7 @@
     "$value": "{abyss-500}"
   },
   "focus-ring": {
-    "$value": "{cyan-840}"
+    "$value": "{azure-840}"
   },
   "status-neutral-ink": {
     "$value": "{abyss-800}"

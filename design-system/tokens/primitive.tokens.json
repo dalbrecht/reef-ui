@@ -111,14 +111,14 @@
       }
     }
   },
-  "cyan-240": {
+  "azure-240": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.24,
-        0.041,
-        212
+        0.045,
+        224
       ]
     },
     "$extensions": {
@@ -127,14 +127,14 @@
       }
     }
   },
-  "cyan-945": {
+  "azure-945": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.945,
         0.03,
-        212
+        224
       ]
     },
     "$extensions": {
@@ -289,14 +289,14 @@
       }
     }
   },
-  "cyan-820": {
+  "azure-820": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.82,
-        0.13,
-        212
+        0.123,
+        224
       ]
     },
     "$extensions": {
@@ -305,14 +305,14 @@
       }
     }
   },
-  "cyan-480": {
+  "azure-480": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.48,
-        0.083,
-        212
+        0.09,
+        224
       ]
     },
     "$extensions": {
@@ -321,14 +321,14 @@
       }
     }
   },
-  "cyan-880": {
+  "azure-880": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.88,
-        0.103,
-        212
+        0.08,
+        224
       ]
     },
     "$extensions": {
@@ -337,14 +337,14 @@
       }
     }
   },
-  "cyan-420": {
+  "azure-420": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.42,
-        0.073,
-        212
+        0.078,
+        224
       ]
     },
     "$extensions": {
@@ -353,14 +353,14 @@
       }
     }
   },
-  "cyan-850": {
+  "azure-850": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.85,
-        0.12,
-        212
+        0.101,
+        224
       ]
     },
     "$extensions": {
@@ -369,14 +369,14 @@
       }
     }
   },
-  "cyan-450": {
+  "azure-450": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.45,
-        0.078,
-        212
+        0.084,
+        224
       ]
     },
     "$extensions": {
@@ -449,14 +449,14 @@
       }
     }
   },
-  "cyan-840": {
+  "azure-840": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.84,
-        0.139,
-        212
+        0.108,
+        224
       ]
     },
     "$extensions": {
@@ -465,14 +465,14 @@
       }
     }
   },
-  "cyan-580": {
+  "azure-580": {
     "$type": "color",
     "$value": {
       "colorSpace": "oklch",
       "components": [
         0.58,
-        0.101,
-        212
+        0.108,
+        224
       ]
     },
     "$extensions": {
